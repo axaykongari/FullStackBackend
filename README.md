@@ -3,7 +3,6 @@
 This is a ready-to-run Express.js backend for the Fullstack practical test requirements.
 It includes:
 - JWT authentication (register/login)
-- Profile image upload + Sharp resize (200x200)
 - Task management with single file upload per task
 - Email notifications via Nodemailer (Gmail SMTP)
 - CSV export endpoint
